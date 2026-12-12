@@ -1,0 +1,41 @@
+﻿计重项,类别,名称或装配代号,材料,数量,几何估重合计 g,加工文件,说明
+ESC-KIT,打印,Pedestal_5x4d3.2,PA12,4,0.2077,Pedestal_5x4d3.2.step,
+ESC-KIT,标准件,HexNut_M3,钢,4,1.4344,,
+ESC-KIT,标准件,ISO4762_M3x14_u,钢,4,5.0838,,末尾为模型方向，相同规格合并采购
+ESC-KIT,附件,Damping_3.76x1.6d3.14,减振套截面,4,0.0247,,两端及腰部为一体，每机只购 4 个减振套
+ESC-KIT,附件,Damping_5.3x1.2d3.14,减振套截面,8,0.1581,,两端及腰部为一体，每机只购 4 个减振套
+FRAME,打印,BEC_PA12Bridge,PA12,1,1.7353,BEC_PA12Bridge.step,
+FRAME,打印,CamStand_4.1x7d2.2,PA12,4,0.2948,CamStand_4.1x7d2.2.step,
+FRAME,打印,FCPost_6x8d3.3,PA12,4,0.7068,FCPost_6x8d3.3.step,
+FRAME,打印,FlowStand_4.5x30d2.25,PA12,4,1.6032,FlowStand_4.5x30d2.25.step,
+FRAME,打印,Insulator_4.6x3d2.2,PA12,4,0.1723,Insulator_4.6x3d2.2.step,
+FRAME,打印,Insulator_6x6d3.2,PA12,6,0.8157,Insulator_6x6d3.2.step,
+FRAME,打印,NX_Bridge,PA12,2,1.2992,NX_Bridge.step,
+FRAME,打印,PMU_Stand,PA12,4,0.4023,PMU_Stand.step,隔柱高 5.5 mm，每个耳位一件
+FRAME,打印,Post50,PA12,4,7.6001,Post50.step,
+FRAME,打印,LidarCradle_PA12,PA12,1,19.6682,LidarCradle_PA12.step,
+FRAME,打印,ShortFoot,PA12,4,18.0229,ShortFoot.step,
+FRAME,打印,StereoBracket_PA12_L60,PA12,1,9.7519,StereoBracket_PA12_L60.step,
+FRAME,板材,ArmShim_1,碳纤维,4,8.9737,Carbon-2mm.dxf,每臂一片
+FRAME,板材,Lower_Clamp,碳纤维,1,61.7406,Carbon-2mm.dxf,
+FRAME,板材,BellyPan,碳纤维,1,60.5863,Carbon-2mm.dxf,
+FRAME,板材,Upper_Clamp,碳纤维,1,44.0372,Carbon-2mm.dxf,
+FRAME,板材,Spar_1,碳纤维,4,70.1329,Carbon-3mm.dxf,四臂通用
+FRAME,标准件,HexNut_M2,钢,16,2.1406,,
+FRAME,标准件,HexNut_M3,钢,20,7.1721,,
+FRAME,标准件,ISO4762_M2x10_d,钢,4,1.6331,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M2x12_d,钢,4,1.8304,,四耳安装试配，检查螺钉与下方采时板净距
+FRAME,标准件,ISO4762_M2x14_u,钢,4,2.0277,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M2x35_u,钢,4,4.0992,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M3x12_u,钢,8,9.2799,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M3x14_u,钢,6,7.6258,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M3x20_u,钢,4,6.4156,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M3x5_x,钢,2,1.5431,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M3x6_u,钢,26,21.5034,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M3x8_d,钢,12,11.2564,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,ISO4762_M3x8_u,钢,8,7.5043,,末尾为模型方向，相同规格合并采购
+FRAME,标准件,M3_Insert_5x4,黄铜,24,8.88,,
+FRAME,附件,BEC_ThermalAdhesive,导热绝缘贴,1,0.3367,,
+FRAME,附件,BEC_TrayTape,泡棉,1,0.2695,,
+FRAME,附件,Washer_6x0.4d3.2,绝缘材料,4,0.0372,,
+NX,标准件,ISO4762_M2x14_u,钢,4,2.0277,,末尾为模型方向，相同规格合并采购

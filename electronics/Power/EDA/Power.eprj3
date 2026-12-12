@@ -1,10 +1,10 @@
 {
   "name": "Power",
-  "owner_uuid": "7226e022a91557f27226e022a91557f2",
-  "creator_uuid": "7226e022a91557f27226e022a91557f2",
-  "modifier_uuid": "7226e022a91557f27226e022a91557f2",
-  "created_at": "2026-12-13 02:58:36",
-  "updated_at": "2026-12-13 02:58:36",
+  "owner_uuid": "3557d782cb88b8dd3557d782cb88b8dd",
+  "creator_uuid": "3557d782cb88b8dd3557d782cb88b8dd",
+  "modifier_uuid": "3557d782cb88b8dd3557d782cb88b8dd",
+  "created_at": "2026-12-13 04:44:17",
+  "updated_at": "2026-12-13 04:44:17",
   "content": "",
   "archive": false,
   "cbb_project": 0,
@@ -19,48 +19,48 @@
   "format": "folder",
   "profile": {
     "boards": {
-      "6bab48e90c9f4e39": {
-        "uuid": "6bab48e90c9f4e39",
+      "84d71da6ef0da524": {
+        "uuid": "84d71da6ef0da524",
         "title": "Power",
         "zIndex": 1
       }
     },
     "schematics": {
-      "6b770fda3bf12d40": {
-        "uuid": "6b770fda3bf12d40",
+      "0b27c4d0b4b7b8cd": {
+        "uuid": "0b27c4d0b4b7b8cd",
         "name": "Power",
-        "board": "6bab48e90c9f4e39",
+        "board": "84d71da6ef0da524",
         "source": "",
-        "version": "1797101916389",
-        "updateTime": 1797101916389
+        "version": "1797108257740",
+        "updateTime": 1797108257740
       }
     },
     "sheets": {
-      "e7b960f76f075ac8": {
-        "uuid": "e7b960f76f075ac8",
+      "6f21703832a190f4": {
+        "uuid": "6f21703832a190f4",
         "title": "Power",
-        "schematic_uuid": "6b770fda3bf12d40",
+        "schematic_uuid": "0b27c4d0b4b7b8cd",
         "zIndex": 1,
         "source": "",
-        "version": "1797101916389",
-        "updateTime": 1797101916389
+        "version": "1797108257740",
+        "updateTime": 1797108257740
       }
     },
     "pcbs": {
-      "97e3b1d9da295b8d": {
-        "uuid": "97e3b1d9da295b8d",
+      "64e160b96cd08c01": {
+        "uuid": "64e160b96cd08c01",
         "title": "Power",
-        "board": "6bab48e90c9f4e39",
+        "board": "84d71da6ef0da524",
         "parent_uuid": "",
         "source": "",
-        "version": "1797101916389",
-        "updateTime": 1797101916389
+        "version": "1797108257740",
+        "updateTime": 1797108257740
       }
     },
     "panels": {},
     "blockSymbols": {},
     "owner": {
-      "uuid": "7226e022a91557f27226e022a91557f2"
+      "uuid": "3557d782cb88b8dd3557d782cb88b8dd"
     },
     "simSchematics": {},
     "simulations": {}

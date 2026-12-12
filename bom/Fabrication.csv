@@ -1,19 +1,19 @@
-﻿代号,零件,单机数量,材料,板厚 mm,估计行质量 g,图纸,排版或装配说明
-Upper_Clamp,上夹板,1,碳纤维板,2,54.014,Upper_Clamp.dxf,Carbon-2mm
-Lower_Clamp,下夹板,1,碳纤维板,2,60.718,Lower_Clamp.dxf,Carbon-2mm
-BellyPan,托盘,1,碳纤维板,2,50.549,BellyPan.dxf,Carbon-2mm
-ArmShim_1,臂根垫片,4,碳纤维板,2,8.974,ArmShim_1.dxf,Carbon-2mm
-MID_Deck,雷达安装板,1,碳纤维板,3,18.009,MID_Deck.dxf,Carbon-3mm
-Spar_1,机臂,4,碳纤维板,3,70.133,Spar_1.dxf,Carbon-3mm
-Post50,机身隔柱,8,PA12,,15.2,Post50.step,上四下四，每端各一颗热熔螺母
-Foot_1,起落脚,4,PA12,,22.587,Foot_1.step,另一侧旋转 180°，每件两颗热熔螺母
-FCPost_6x8d3.3,飞控隔柱,4,PA12,,0.707,FCPost_6x8d3.3.step,高度 8
-Pedestal_5x4d3.2,电调隔柱,4,PA12,,0.208,Pedestal_5x4d3.2.step,高度 4，与减振套配合
-Insulator_6x6d3.2,电源板与计算板隔柱,8,PA12,,1.088,Insulator_6x6d3.2.step,高度 6，两板各四件
-Insulator_4.6x3d2.2,采时板隔柱,4,PA12,,0.172,Insulator_4.6x3d2.2.step,高度 3
-FlowStand_4.5x30d2.25,光流模块隔柱,4,PA12,,1.603,FlowStand_4.5x30d2.25.step,高度 30
-CamStand_4.1x7d2.2,下视相机隔柱,4,PA12,,0.295,CamStand_4.1x7d2.2.step,高度 7
-PackStop_-1,电池后挡,1,PA12,,3.698,PackStop_-1.step,后端，槽位可调
-PackStop_1,电池前挡,1,PA12,,3.698,PackStop_1.step,前端，槽位可调
-StereoBracket_PA12_L60,前视一体斜撑,1,PA12,,9.752,StereoBracket_PA12_L60.step,D435i 立面两孔、底面四孔
-BEC_PA12Bridge,稳压模块绝缘座,1,PA12,,1.735,BEC_PA12Bridge.step,保留接线窗口
+﻿代号,零件,单机数量,材料,厚度 mm,行质量 g,单件图,加工说明
+Pedestal_5x4d3.2,电调隔柱,4,PA12,,0.2077,Pedestal_5x4d3.2.step,
+BEC_PA12Bridge,稳压模块绝缘座,1,PA12,,1.7353,BEC_PA12Bridge.step,
+CamStand_4.1x7d2.2,下视相机隔柱,4,PA12,,0.2948,CamStand_4.1x7d2.2.step,
+FCPost_6x8d3.3,飞控隔柱,4,PA12,,0.7068,FCPost_6x8d3.3.step,
+FlowStand_4.5x30d2.25,光流模块隔柱,4,PA12,,1.6032,FlowStand_4.5x30d2.25.step,
+Insulator_4.6x3d2.2,采时板隔柱,4,PA12,,0.1723,Insulator_4.6x3d2.2.step,
+Insulator_6x6d3.2,电源板与计算板隔柱,6,PA12,,0.8157,Insulator_6x6d3.2.step,
+NX_Bridge,计算板桥形座,2,PA12,,1.2992,NX_Bridge.step,
+PMU_Stand,PMU 绝缘隔柱,4,PA12,,0.4023,PMU_Stand.step,隔柱高 5.5 mm，每个耳位一件
+Post50,机身隔柱,4,PA12,,7.6001,Post50.step,
+LidarCradle_PA12,雷达一体斜撑座,1,PA12,,19.6682,LidarCradle_PA12.step,
+ShortFoot,起落脚,4,PA12,,18.0229,ShortFoot.step,
+StereoBracket_PA12_L60,前视一体斜撑,1,PA12,,9.7519,StereoBracket_PA12_L60.step,
+ArmShim_1,臂根垫片,4,碳纤维,2,8.9737,ArmShim_1.dxf,Carbon-2mm.dxf
+Lower_Clamp,下夹板,1,碳纤维,2,61.7406,Lower_Clamp.dxf,Carbon-2mm.dxf
+BellyPan,托盘,1,碳纤维,2,60.5863,BellyPan.dxf,Carbon-2mm.dxf
+Upper_Clamp,上夹板,1,碳纤维,2,44.0372,Upper_Clamp.dxf,Carbon-2mm.dxf
+Spar_1,机臂,4,碳纤维,3,70.1329,Spar_1.dxf,Carbon-3mm.dxf
