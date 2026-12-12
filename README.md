@@ -1,6 +1,6 @@
 # OpenAerial 360
 
-**开源四旋翼感知平台**
+**360mm轴距开源四旋翼感知平台**
 
 ![OpenAerial 360 标准配置，材质渲染](media/hero.png)
 
